@@ -53,3 +53,10 @@ This project provides hands-on experience with the Charm-Crypto framework and mo
 
 The verification equation `e(P, V) = e(P_pub, U + h·Q_ID)` ensures signature correctness through bilinear pairings. The mathematical proof demonstrates that this equation holds when signatures are generated correctly, making forgery computationally infeasible.
 
+## Contact Information
+
+For questions, collaborations, or feedback regarding this implementation, please reach out:
+
+- **Email**: muhammadshehryarqureshi71@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/muhammad-shehryar-qureshi-310242224/
+- **GitHub**: https://github.com/muhammadshehryar0
