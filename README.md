@@ -1,5 +1,5 @@
-**Cha-Cheon Identity-Based Signature (IBS) Scheme Implementation**
-**Overview**
+Cha-Cheon Identity-Based Signature (IBS) Scheme Implementation
+Overview
 This repository contains a complete Python implementation of the Cha-Cheon Identity-Based Signature (IBS) scheme , a foundational cryptographic protocol published at PKC 2003 that eliminates the need for traditional Public Key Infrastructure (PKI) certificate management.
 
 In identity-based cryptography, a user's identity string (like an email address) serves directly as their public key . This dramatically simplifies key distribution and verification, making IBS ideal for cloud computing, IoT device authentication, and large-scale distributed systems .
