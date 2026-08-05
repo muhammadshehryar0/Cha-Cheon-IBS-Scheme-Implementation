@@ -13,7 +13,7 @@ In identity-based cryptography, **a user's identity string (email, phone number,
 - Identity as Public Key enabling verification using only identity strings
 - SS512 Type-1 Pairing for efficient symmetric pairings
 - Charm-Crypto Framework leveraging high-performance cryptographic primitives
-- Clean Python Implementation with readable code and comprehensive comments
+- Clean Python Implementation with readable code 
 
 ## Cryptographic Foundation
 
